@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Reconstructed from the repository history on 2026-10-26. Releases before 1.0.41 have no record in this repository. Versions whose only change was a publish or metadata bump, with no change to the dependency list, are listed as Publish.
 
+## [1.1.22] - 2026-11-30
+
+### Added
+
+- `jupyterlab_dictation_extension` - speech to text from the audio extension's microphone, with a button in its status bar section, a toggle key binding and an on-screen cue
+
 ## [1.1.21] - 2026-11-12
 
 ### Removed
