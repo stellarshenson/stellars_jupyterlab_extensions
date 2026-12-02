@@ -52,7 +52,7 @@ dependencies = [
     "jupyterlab_makefile_file_type_extension",
     "jupyterlab_markdown_insert_content_extension",
     "jupyterlab_notifications_extension",
-    "jupyterlab_passkey_extension",
+    "jupyterlab_vault_extension",
     "jupyterlab_paste_content_as_markdown_extension",
     "jupyterlab_proxy_launcher_command_extension",
     "jupyterlab_refresh_view_extension",
