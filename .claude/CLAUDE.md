@@ -26,7 +26,7 @@ This file extends workspace-level configuration with project-specific rules.
 - jupyterlab_fold_all_code_extension
 - jupyterlab_git_syntax_extension
 - jupyterlab_github_markdown_alerts_extension
-- jupyterlab_kernel_terminal_workspace_culler_extension
+- jupyterlab_resource_culler_extension
 - jupyterlab_launcher_sections_extension
 - jupyterlab_nb_venv_kernels_ui_extension
 - jupyterlab_makefile_file_type_extension

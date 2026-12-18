@@ -40,7 +40,7 @@ At server start, this metapackage copies saved settings from the old folder of e
 - **[jupyterlab_fold_all_code_extension](https://github.com/stellarshenson/jupyterlab_fold_all_code_extension)** - Fold/unfold all code cells in notebooks
 - **[jupyterlab_git_syntax_extension](https://github.com/stellarshenson/jupyterlab_git_syntax_extension)** - Syntax highlighting for git configuration files (.gitignore, .gitmodules, .gitattributes, .gitconfig)
 - **[jupyterlab_github_markdown_alerts_extension](https://github.com/stellarshenson/jupyterlab_github_markdown_alerts_extension)** - GitHub-style alert blocks in Markdown
-- **[jupyterlab_kernel_terminal_workspace_culler_extension](https://github.com/stellarshenson/jupyterlab_kernel_terminal_workspace_culler_extension)** - Auto-cull idle kernels, terminals, and sessions
+- **[jupyterlab_resource_culler_extension](https://github.com/stellarshenson/jupyterlab_resource_culler_extension)** - Auto-cull idle kernels, terminals, and sessions
 - **[jupyterlab_launcher_sections_extension](https://github.com/stellarshenson/jupyterlab_launcher_sections_extension)** - Custom section icons for launcher via YAML config
 - **[jupyterlab_nb_venv_kernels_ui_extension](https://github.com/stellarshenson/jupyterlab_nb_venv_kernels_ui_extension)** - UI for nb_venv_kernels to navigate to kernel, register and unregister and scan for kernels
 - **[jupyterlab_makefile_file_type_extension](https://github.com/stellarshenson/jupyterlab_makefile_file_type_extension)** - Makefile syntax highlighting and file type registration

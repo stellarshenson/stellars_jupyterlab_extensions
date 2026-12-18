@@ -9,7 +9,7 @@ import os
 import shutil
 from pathlib import Path
 
-__version__ = "1.1.23"
+__version__ = "1.1.24"
 
 log = logging.getLogger(__name__)
 
